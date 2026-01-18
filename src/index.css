@@ -1,0 +1,48 @@
+:root {
+  --font-body: 'Inter', sans-serif;
+  --font-heading: 'Outfit', sans-serif;
+
+  /* HSL Colors */
+  --color-primary: 154, 54%, 52%; /* A vibrant green */
+  --color-primary-dark: 154, 54%, 42%;
+  --color-accent: 260, 100%, 65%; /* Soft purple for gradients/accents */
+  --color-bg-dark: 220, 15%, 10%; /* Dark background */
+  --color-glass: 220, 15%, 16%; /* Glass card bg */
+  --color-text-main: 0, 0%, 100%;
+  --color-text-sub: 220, 10%, 80%;
+  --color-text-muted: 220, 10%, 60%;
+  
+  --radius-lg: 24px;
+  --radius-md: 16px;
+  --radius-sm: 8px;
+  
+  --shadow-lg: 0 20px 50px -12px rgba(0, 0, 0, 0.5);
+  --shadow-glow: 0 0 20px -5px hsla(var(--color-primary), 0.5);
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  background-color: hsl(var(--color-bg-dark));
+  color: hsl(var(--color-text-main));
+  -webkit-font-smoothing: antialiased;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  /* Premium Mesh Gradient Background */
+  background: 
+    radial-gradient(circle at 15% 50%, hsla(250, 40%, 20%, 0.4) 0%, transparent 50%),
+    radial-gradient(circle at 85% 30%, hsla(154, 40%, 15%, 0.3) 0%, transparent 50%),
+    hsl(var(--color-bg-dark));
+  background-attachment: fixed;
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4, button, label, input, select {
+  font-family: var(--font-heading);
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New', monospace;
+}
